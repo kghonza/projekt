@@ -1,0 +1,325 @@
+﻿<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Přihláška na kurz programování</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: sans-serif;
+            background-color: #f0f0f0;
+        }
+
+        .menu-container {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            padding: 10px;
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: #f8f8f8;
+            list-style: none;
+        }
+
+        .menu-item {
+            padding: 15px 25px;
+            background-color: #4CAF50;
+            color: white;
+            text-align: center;
+            border-radius: 5px;
+            flex: 1;
+        }
+
+        .menu-item a {
+            text-decoration: none;
+            color: white;
+            display: block;
+        }
+
+        .menu-item a:hover {
+            color: blue;
+        }
+
+        .karticka {
+            width: 250px;
+            height: 120px;
+            padding: 20px;
+            margin: 15px;
+            border: 3px solid #4CAF50;
+            background-color: white;
+        }
+
+        .flex-container {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            padding: 0;
+            list-style: none;
+            background-color: #ddd;
+            padding: 15px;
+        }
+
+        .flex-polozka {
+            background-color: #4CAF50;
+            color: white;
+            padding: 20px;
+            font-weight: bold;
+            border-radius: 5px;
+        }
+
+        h2 {
+            margin-top: 40px;
+        }
+
+        input, textarea, select {
+            width: 60%;
+            padding: 10px;
+            margin: 15px;
+        }
+
+        label {
+            background-color: #F0F0AA;
+            padding: 10px;
+            margin: 15px;
+            display: inline-block;
+        }
+
+        label.label-inline {
+            display: inline;
+            background-color: transparent;
+            padding: 0;
+            margin: 0 0 0 5px;
+        }
+
+        input[type="checkbox"], input[type="radio"] {
+            width: auto;
+            margin: 5px;
+        }
+
+        @media (max-width: 768px) {
+            body {
+                font-size: 14px;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .menu-container {
+                flex-direction: column;
+            }
+            nav {
+                flex-direction: column;
+            }
+            input, textarea, select {
+                width: 90%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="menu-container">
+        <div class="menu-<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Přihláška na kurz programování</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: sans-serif;
+            background-color: #f0f0f0;
+        }
+
+        .menu-container {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            padding: 10px;
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: #f8f8f8;
+            list-style: none;
+        }
+
+        .menu-item {
+            padding: 15px 25px;
+            background-color: #4CAF50;
+            color: white;
+            text-align: center;
+            border-radius: 5px;
+            flex: 1;
+        }
+
+        .menu-item a {
+            text-decoration: none;
+            color: white;
+            display: block;
+        }
+
+        .menu-item a:hover {
+            color: blue;
+        }
+
+        .karticka {
+            width: 250px;
+            height: 120px;
+            padding: 20px;
+            margin: 15px;
+            border: 3px solid #4CAF50;
+            background-color: white;
+        }
+
+        .flex-container {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            padding: 0;
+            list-style: none;
+            background-color: #ddd;
+            padding: 15px;
+        }
+
+        .flex-polozka {
+            background-color: #4CAF50;
+            color: white;
+            padding: 20px;
+            font-weight: bold;
+            border-radius: 5px;
+        }
+
+        h2 {
+            margin-top: 40px;
+        }
+
+        input, textarea, select {
+            width: 60%;
+            padding: 10px;
+            margin: 15px;
+        }
+
+        label {
+            background-color: #F0F0AA;
+            padding: 10px;
+            margin: 15px;
+            display: inline-block;
+        }
+
+        label.label-inline {
+            display: inline;
+            background-color: transparent;
+            padding: 0;
+            margin: 0 0 0 5px;
+        }
+
+        input[type="checkbox"], input[type="radio"] {
+            width: auto;
+            margin: 5px;
+        }
+
+        @media (max-width: 768px) {
+            body {
+                font-size: 14px;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .menu-container {
+                flex-direction: column;
+            }
+            nav {
+                flex-direction: column;
+            }
+            input, textarea, select {
+                width: 90%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="menu-container">
+        <div class="menu-item"><a href="#o-kurzu">O kurzu</a></div>
+        <div class="menu-item"><a href="#informace">Informace</a></div>
+        <div class="menu-item"><a href="#prihlaska">Přihláška</a></div>
+    </div>
+
+    <div style="max-width: 900px; margin: 0 auto; padding: 20px; background-color: white;">
+
+        <section id="o-kurzu">
+            <h1>Hlavní nadpis: Kurz programování HTML a CSS</h1>
+            <h2>Podnadpis: Nauč se vytvářet moderní webové stránky</h2>
+            <p>Vítejte na stránce našeho intenzivního kurzu kódování. Tento kurz je navržen pro úplné začátečníky, kteří chtějí pochopit strukturu webu, základy designu a chtějí se naučit psát čistý kód.</p>
+            <p>Během výuky proniknete do tajů kódování a vyzkoušíte si vše v praxi.<br>Stačí vyplnit závaznou přihlášku níže a zajistit si tak své místo v kurzu.</p>
+        </section>
+
+        <section id="informace">
+            <h2>Odkazy, obrázky a strukturování</h2>
+            <div>
+                <a href="https://www.w3schools.com" target="_blank" title="Odkaz na výukový web W3Schools">Studijní materiály pro kurz naleznete na webu W3Schools</a>
+            </div>
+            
+            <div style="margin-top: 20px;">
+                <img src="obrazek.jpg" alt="Ilustrační foto studia" width="300" height="200" title="Učebna programování">
+            </div>
+
+            <h2>CSS, Box model a Flexbox</h2>
+            <div class="karticka">
+                <h3>Můj stylovaný Box</h3>
+                <p>Ukázka vlastností šířky, výšky, ohraničení a odsazení prvku.</p>
+            </div>
+
+            <h3>Zarovnání Flexboxu na střed</h3>
+            <div class="flex-container">
+                <div class="flex-polozka">A</div>
+                <div class="flex-polozka">B</div>
+                <div class="flex-polozka">C</div>
+            </div>
+        </section>
+
+        <section id="prihlaska">
+            <h2>Závazná přihláška na kurz</h2>
+            <form action="odeslani.php" method="post">
+                
+                <label for="jmeno">Jméno a příjmení:</label><br>
+                <input type="text" id="jmeno" name="jmeno" required><br><br>
+
+                <label for="email">Kontaktní Email:</label><br>
+                <input type="email" id="email" name="email" required><br><br>
+
+                <label for="zprava">Vaše motivace / Proč se hlásíte na kurz?:</label><br>
+                <textarea id="zprava" name="zprava" rows="5" required></textarea><br><br>
+
+                <p>Vyberte technologie, které vás zajímají:</p>
+                <input type="checkbox" id="sport" name="zajmy[]" value="HTML5">
+                <label for="sport" class="label-inline">HTML5</label><br>
+                <input type="checkbox" id="hudba" name="zajmy[]" value="CSS3">
+                <label for="hudba" class="label-inline">CSS3</label><br>
+                <input type="checkbox" id="cestovani" name="zajmy[]" value="JavaScript">
+                <label for="cestovani" class="label-inline">JavaScript</label><br><br>
+
+                <p>Preferovaná forma výuky:</p>
+                <input type="radio" id="muz" name="pohlavi" value="Prezenčně" required>
+                <label for="muz" class="label-inline">Prezenčně (v učebně)</label><br>
+                <input type="radio" id="zena" name="pohlavi" value="Online" required>
+                <label for="zena" class="label-inline">Online (přes internet)</label><br><br>
+
+                <label for="kraj">Vyberte váš kraj:</label><br>
+                <select id="kraj" name="kraj" required>
+                    <option value="">-- Vyber --</option>
+                    <option value="Praha">Praha</option>
+                    <option value="Jihomoravský">Jihomoravský</option>
+                    <option value="Moravskoslezský">Moravskoslezský</option>
+                    <option value="Plzeňský">Plzeňský</option>
+                </select><br><br>
+
+                <input type="submit" value="Odeslat" style="background-color: #4CAF50; color: white; border: none; padding: 10px 20px; width: auto; cursor: pointer;">
+                <input type="reset" value="Vymazat" style="background-color: #f44336; color: white; border: none; padding: 10px 20px; width: auto; cursor: pointer;">
+            </form>
+        </section>
+
+    </div>
+
+</body>
+</html>
